@@ -119,7 +119,7 @@ section{padding:var(--sec) 0}
 .film .head,.every .head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px clamp(32px,6vw,96px);align-items:end;margin-bottom:clamp(32px,4vw,56px)}
 .film .lead,.every .lead{color:var(--soft)}
 .film video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:clamp(12px,1.6vw,22px);background:var(--blue)}
-.chapters{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:16px}
+.chapters{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:16px}
 .chapters button{min-height:56px;text-align:left;padding:8px 16px;border:0;border-radius:12px;background:var(--ice);color:var(--navy);font-weight:600;transition:background .2s}
 .chapters button span{display:block;font-weight:400;font-size:.875rem;font-variant-numeric:tabular-nums;color:#22344F}
 .chapters button:hover{background:var(--ice-line)}.chapters button[aria-current]{background:var(--navy);color:#fff}.chapters button[aria-current] span{color:#DCE8F8}
@@ -301,3 +301,4 @@ details p{padding:0 40px 24px 4px;color:var(--soft);max-width:66ch}
 .confirm .er{color:#A3231C;font-weight:600;min-height:1.6em}.confirm button.solid,.confirm a.solid{background:var(--blue);color:#fff;border:0;border-radius:12px;min-height:54px;padding:14px 26px;font-weight:600;text-decoration:none;display:inline-grid;place-items:center}.confirm .solid:hover{background:var(--blue-deep)}
 .confirm .plain{background:none;border:1px solid #74849B;border-radius:12px;min-height:54px;padding:12px 22px;font-weight:600}.confirm .go{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;margin:20px 0}.confirm .fine{margin-top:26px;font-size:.9375rem;color:var(--soft)}.confirm .paste{margin:30px 0 14px}
 .confirm fieldset{border:0;padding:0;margin:6px 0 4px}.confirm legend,.confirm .cl{font-weight:600;padding:0;margin:8px 0 4px}.confirm fieldset .ck{padding:8px 0}.confirm textarea{width:100%;padding:12px 14px;font:inherit;color:var(--ink);background:#fff;border:1px solid #74849B;border-radius:12px;resize:vertical}.confirm .sm{margin:0;font-size:.9375rem;color:var(--soft)}
+.film h1{font-size:clamp(2.1rem,4.3vw,3.7rem)}
